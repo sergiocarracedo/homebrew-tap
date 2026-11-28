@@ -1,8 +1,8 @@
 class Sirenodeck < Formula
   desc "Config-driven Stream Deck controller"
   homepage "https://github.com/sergiocarracedo/sireno-deck"
-  url "https://github.com/sergiocarracedo/sireno-deck/releases/download/%40sirenodeck%2Fsirenodeck-0.4.1-homebrew/sirenodeck-sirenodeck-0.4.1.tgz"
-  sha256 "89be8dae9a87754cb9b2a4cd10c979f0985a551f1d6c46426544bdfe8f68540d"
+  url "https://github.com/sergiocarracedo/sireno-deck/releases/download/%40sirenodeck%2Fsirenodeck-0.4.2-homebrew/sirenodeck-sirenodeck-0.4.2.tgz"
+  sha256 "048cfd1a3531e40fc380341eed96897585f4ad8049486889c93a8b402cb7c8df"
   license "MIT"
 
   depends_on "node"
